@@ -12,6 +12,8 @@ I build practical AI agents, full-stack applications and tools for more reliable
 
 | Project | Focus | Explore |
 | --- | --- | --- |
+| **Route Arena** | Compare model routing decisions offline with `route-arena bench` | [Source](https://github.com/Danush-Aries/route-arena) · [CI](https://github.com/Danush-Aries/route-arena/actions) |
+| **Tokenwatch** | Monitor token use and estimated costs with a local SQLite dashboard | [Source](https://github.com/Danush-Aries/tokenwatch) · [CI](https://github.com/Danush-Aries/tokenwatch/actions) |
 | **Jarvis** | Multi-provider AI assistant with voice and command-line interfaces | [Source](https://github.com/Danush-Aries/jarvis) · [CI](https://github.com/Danush-Aries/jarvis/actions) |
 | **PromptDiff** | Regression testing for model and prompt changes | [Source](https://github.com/Danush-Aries/promptdiff) · [CI](https://github.com/Danush-Aries/promptdiff/actions) |
 | **MCP Sentinel** | Security checks for MCP configurations | [Source](https://github.com/Danush-Aries/mcp-sentinel) · [CI](https://github.com/Danush-Aries/mcp-sentinel/actions) |
@@ -36,7 +38,7 @@ I build practical AI agents, full-stack applications and tools for more reliable
 - [Three.js edition](https://danush-aries.github.io/Danush-Aries/immersive/) — interactive exploration with a non-WebGL fallback.
 - [Portfolio validation](https://github.com/Danush-Aries/Danush-Aries/actions/workflows/portfolio-check.yml) — automated browser checks for navigation, filtering, student tools and 3D rendering.
 
-Project maturity varies; see each repository's documentation and CI history for its current status. Feedback, reproducible bug reports and contributions are welcome. If a project is useful to you, consider starring its repository.
+See each project’s README for setup steps and provider requirements. Reproducible bug reports and contributions are welcome.
 
 ## Education
 

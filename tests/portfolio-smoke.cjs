@@ -26,6 +26,11 @@ const server=http.createServer((req,res)=>{const file=pages.get(new URL(req.url,
     await page.route('https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js',route=>route.fulfill({status:200,contentType:'application/javascript',headers:{'Access-Control-Allow-Origin':'*'},body:module}));
     await page.goto(base);
     assert.equal(await page.locator('.project:visible').count(),9);
+    const projectLinks = await page.locator('.project a').evaluateAll(links => links.map(a => a.href));
+    assert.equal(new Set(projectLinks).size, 9, 'Distinct project links');
+    for (const name of ['route-arena', 'tokenwatch']) {
+      assert.ok(projectLinks.includes('https://github.com/Danush-Aries/' + name), 'Missing ' + name);
+    }
     await page.getByRole('button',{name:'Security',exact:true}).click();
     assert.equal(await page.locator('.project:visible').count(),3);
     await page.getByRole('button',{name:'All projects'}).click();
