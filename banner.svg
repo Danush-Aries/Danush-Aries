@@ -24,6 +24,7 @@
       @keyframes blink { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
       @keyframes caret { 50% { opacity: 0; } }
       .caret { animation: caret 1s steps(1) infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse, .hot, .caret { animation: none !important; } }
     </style>
   </defs>
 
@@ -56,6 +57,6 @@
   <text class="mono" x="64" y="78" font-size="16" fill="#22d3ee" letter-spacing="3">&gt; HELLO_WORLD, I AM</text>
   <text x="62" y="146" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="62" font-weight="800" fill="url(#txt)">Dhanush Shankar</text>
   <text class="mono" x="64" y="190" font-size="22" fill="#e2e8f0">AI &amp; Security Engineer</text>
-  <text class="mono" x="64" y="226" font-size="15" fill="#94a3b8">LLM agents · MCP · AI red-teaming · pentest tooling</text>
+  <text class="mono" x="64" y="226" font-size="15" fill="#94a3b8">AI applications · full-stack engineering · defensive security</text>
   <text class="mono" x="64" y="270" font-size="14" fill="#00ff88">$ status --open-to AI/ML · Cybersecurity · SDE<tspan class="caret" fill="#00ff88"> ▋</tspan></text>
 </svg>

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dhanush Shankar · AI & Security Engineer</title>
-<meta name="description" content="I build AI agents, then try to break them. B.Tech CSE 2026 graduate, open to AI/ML, cybersecurity and software roles.">
+<meta name="description" content="Projects in AI engineering, full-stack development and defensive security by Dhanush Shankar, a 2026 B.Tech CSE graduate in Bengaluru.">
 <meta property="og:title" content="Dhanush Shankar · AI & Security Engineer">
-<meta property="og:description" content="I build AI agents, then try to break them.">
+<meta property="og:description" content="I build AI applications and the tools that make them reliable.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@300;400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,8 +27,11 @@
   a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 
   nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font: 400 13px var(--mono); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .skip { position: absolute; z-index: 2; top: 8px; left: 20px; padding: 8px 14px; background: var(--panel); transform: translateY(-150%); }
+  .skip:focus { transform: none; }
   nav .handle { color: var(--muted); }
-  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 12px 22px; list-style: none; }
   nav a { color: var(--text); text-decoration: none; }
   nav a:hover { color: var(--green); }
 
@@ -57,7 +60,7 @@
   #out a { color: var(--green); }
   .prompt { display: flex; gap: 8px; padding: 6px 18px 16px; color: var(--green); }
   .prompt input { flex: 1; background: none; border: 0; color: var(--text); font: inherit; caret-color: var(--green); }
-  .prompt input:focus-visible { outline: none; }
+  .prompt input { min-width: 0; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px; border-top: 1px solid var(--line); }
   .chips button { font: 400 12px var(--mono); color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 3px; padding: 4px 9px; cursor: pointer; }
   .chips button:hover { color: var(--green); border-color: var(--green); }
@@ -110,15 +113,30 @@
     .split { grid-template-columns: 1fr; }
     .col + .col { border-left: 0; border-top: 1px solid var(--line); }
     .skills { grid-template-columns: 1fr 1fr; }
-    nav ul { display: none; }
+    nav { align-items: flex-start; gap: 12px 20px; flex-wrap: wrap; }
+    h1 { font-size: clamp(35px, 10vw, 60px); }
   }
+  .eyebrow { margin: 0 0 14px; color: var(--cyan); font: 600 12px var(--mono); }
+  .featured { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin: 0 0 26px; }
+  .card { display: flex; flex-direction: column; gap: 10px; padding: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+  .card { border-top: 2px solid var(--cyan); background: linear-gradient(155deg, #0b2220, var(--panel) 60%); }
+  .card:nth-child(2) { border-top-color: var(--green); }
+  .card:nth-child(3) { border-top-color: #ffd166; }
+  .card h3 { font: 600 17px/1.4 var(--mono); overflow-wrap: anywhere; }
+  .card p { font-size: 15px; }
+  .card a { margin-top: auto; align-self: start; }
+  .card .pm { margin: 0; }
+  .motion { margin-top: 12px; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px; cursor: pointer; }
+  [hidden] { display: none !important; }
+  @media (max-width: 700px) { .featured { grid-template-columns: 1fr; } .hero { gap: 28px; padding-bottom: 42px; } section { padding-top: 56px; } }
   @media (prefers-reduced-motion: reduce) { canvas#rain { display: none; } html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-<canvas id="rain" aria-hidden="true"></canvas>
+<canvas id="rain" aria-hidden="true" hidden></canvas>
 <div class="wrap">
-  <nav>
+  <a class="skip" href="#work">Skip to projects</a>
+  <nav aria-label="Main navigation">
     <span class="handle">~/danush-aries</span>
     <ul>
       <li><a href="#work">Work</a></li>
@@ -130,23 +148,24 @@
 
   <header class="hero">
     <div>
-      <h1>Dhanush<span>Shankar</span></h1>
-      <p class="pitch">I build AI agents, then try to break them.</p>
+      <p class="eyebrow">AI ENGINEERING / FULL-STACK / SECURITY</p>
+      <h1>Dhanush <span>Shankar</span></h1>
+      <p class="pitch">I build AI applications and the tools that make them reliable.</p>
       <p class="sub">AI &amp; security engineer from Bengaluru. B.Tech CSE, GITAM University, class of 2026. Looking for internships and entry-level roles in AI/ML, cybersecurity and software development.</p>
       <div class="cta">
-        <a class="btn solid" href="#contact">Get in touch</a>
-        <a class="btn ghost" href="https://github.com/Danush-Aries">See my GitHub</a>
+        <a class="btn solid" href="#work">Explore projects</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
       </div>
     </div>
 
     <div class="term" aria-label="Interactive terminal">
       <div class="term-bar"><i></i><i></i><i></i><span>guest@danush: ~</span></div>
-      <div id="out" aria-live="polite"></div>
-      <form class="prompt" id="form">
-        <label for="cmd">$</label>
+      <div id="out" role="log" aria-label="Terminal output" tabindex="0"><p>Portfolio terminal. Projects, skills and contact information are also available below.</p></div>
+      <form class="prompt" id="form" hidden>
+        <label for="cmd"><span aria-hidden="true">$</span><span class="sr-only">Terminal command</span></label>
         <input id="cmd" autocomplete="off" spellcheck="false" placeholder="type help">
       </form>
-      <div class="chips" aria-label="Quick commands">
+      <div class="chips" id="chips" hidden aria-label="Quick commands">
         <button type="button" data-c="whoami">whoami</button>
         <button type="button" data-c="projects">projects</button>
         <button type="button" data-c="skills">skills</button>
@@ -155,26 +174,29 @@
     </div>
   </header>
 
-  <div class="strip" aria-label="GitHub numbers">
-    <div><b id="s-repos">50+</b><span>public repos</span></div>
-    <div><b id="s-sec">17+</b><span>AI security tools</span></div>
-    <div><b id="s-agents">9</b><span>agent projects</span></div>
+  <main>
+  <div class="strip" aria-label="Profile highlights">
     <div><b>2026</b><span>B.Tech CSE graduate</span></div>
+    <div><b>Bengaluru</b><span>Open to India-based opportunities</span></div>
   </div>
-
-  <section id="work">
-    <h2>Build and break</h2>
-    <p class="lead">Half my work is shipping AI systems. The other half is attacking them and building the tools that catch those attacks. Every project here is open source.</p>
+  <section id="work" tabindex="-1">
+    <h2>Selected work</h2>
+    <p class="lead">Start with three projects that show how I build, test and ship AI applications.</p>
+    <div class="featured">
+      <article class="card"><p class="pm">Python · LLM APIs · MCP</p><h3>Multi-provider AI assistant</h3><p>A Python assistant with CLI, web and voice interfaces. Provider fallback keeps requests moving when an LLM service is unavailable.</p><a href="https://github.com/Danush-Aries/jarvis">View jarvis on GitHub</a></article>
+      <article class="card"><p class="pm">Next.js · TypeScript · RAG</p><h3>Source-grounded support chat</h3><p>Streams answers from a knowledge base with inline citations and an escalation path for a human reviewer.</p><a href="https://github.com/Danush-Aries/customer-support-agent">View customer-support-agent on GitHub</a></article>
+      <article class="card"><p class="pm">Python · pytest · CI</p><h3>Prompt regression testing</h3><p>A pytest-based harness with reviewed baselines and recorded responses so prompt changes can be tested offline.</p><a href="https://github.com/Danush-Aries/promptdiff">View promptdiff on GitHub</a></article>
+    </div>
     <div class="split">
-      <div class="col build">
-        <h3>Build</h3>
-        <p>Agents and apps that act in the real world.</p>
-        <div id="build-list"></div>
+      <div class="col build"><h3>Engineering</h3>
+        <a class="proj" href="https://github.com/Danush-Aries/agent-os"><span class="pn">agent-os</span><p class="pd">Agent runtime with scheduling, shared state and tool integration.</p><p class="pm">Python</p></a>
+        <a class="proj" href="https://github.com/Danush-Aries/route-arena"><span class="pn">route-arena</span><p class="pd">LLM routing with offline evaluation and trade-offs for cost, quality and latency.</p><p class="pm">Python</p></a>
+        <a class="proj" href="https://github.com/Danush-Aries/tokenwatch"><span class="pn">tokenwatch</span><p class="pd">Self-hosted dashboard and proxy for tracking token use and cost.</p><p class="pm">Python</p></a>
       </div>
-      <div class="col break">
-        <h3>Break &amp; defend</h3>
-        <p>Red-team labs, scanners and linters for AI and code.</p>
-        <div id="break-list"></div>
+      <div class="col break"><h3>Defensive security</h3>
+        <a class="proj" href="https://github.com/Danush-Aries/mcp-sentinel"><span class="pn">mcp-sentinel</span><p class="pd">Checks MCP configurations for exposed secrets and risky settings.</p><p class="pm">Python</p></a>
+        <a class="proj" href="https://github.com/Danush-Aries/injectsweep"><span class="pn">injectsweep</span><p class="pd">Flags prompt-injection patterns before documents reach a retrieval index.</p><p class="pm">Python</p></a>
+        <a class="proj" href="https://github.com/Danush-Aries/tracewarden"><span class="pn">tracewarden</span><p class="pd">Reviews recorded agent activity for suspicious calls.</p><p class="pm">Python</p></a>
       </div>
     </div>
   </section>
@@ -192,7 +214,7 @@
 
   <section id="path">
     <h2>How I got here</h2>
-    <p class="lead">Education and certifications, oldest first.</p>
+    <p class="lead">Education and selected certifications.</p>
     <ol class="path">
       <li><div class="when">2022 – 2026</div><div class="what">B.Tech, Computer Science &amp; Engineering</div><div class="where">GITAM University</div></li>
       <li><div class="when">Certification</div><div class="what">Ethical Hacking Essentials (EHE)</div><div class="where">EC-Council</div></li>
@@ -202,8 +224,8 @@
   </section>
 
   <section class="contact" id="contact">
-    <h2>Hiring for AI or security?</h2>
-    <p class="lead">I reply to every message. Email is fastest.</p>
+    <h2>Let’s connect</h2>
+    <p class="lead">I’m open to internships and entry-level roles in AI/ML, full-stack software engineering and defensive security.</p>
     <a class="mail" href="mailto:danushankar3@gmail.com">danushankar3@gmail.com</a>
     <div class="cta">
       <a class="btn solid" href="https://linkedin.com/in/dhanush-shankar-u">Message me on LinkedIn</a>
@@ -211,102 +233,87 @@
     </div>
   </section>
 
-  <footer>Built by hand with HTML, CSS and a little JavaScript. Hosted on GitHub Pages.</footer>
+  </main>
+  <footer>Built with HTML, CSS and JavaScript. Hosted on GitHub Pages.<br><button type="button" id="motion" class="motion" hidden>Enable background animation</button></footer>
 </div>
 
 <script>
-const GH = 'https://github.com/Danush-Aries/';
-const BUILD = [
-  ['jarvis', 'Multi-provider AI assistant with voice, web and command-line versions.', 'Python'],
-  ['agent-os', 'A runtime for cooperating agents: scheduler, memory, tools and guardrails.', 'Python'],
-  ['computer-use-agent', 'Claude controlling a sandboxed Linux desktop through screenshots and clicks.', 'Python'],
-  ['browser-automation-agent', 'An agent that browses the web with Playwright and a Streamlit UI.', 'Python'],
-  ['customer-support-agent', 'Support chat that answers from a knowledge base with RAG and streams replies.', 'TypeScript'],
-  ['promptdiff', 'pytest for prompts: catches when a model or prompt change breaks outputs.', 'Python'],
-  ['route-arena', 'A typed LLM router that scores models and picks the right one per request.', 'Python'],
-  ['fullstack-ai', 'Full-stack AI application with modern frontend and backend integration.', 'TypeScript'],
-  ['tokenwatch', 'Self-hosted proxy and dashboard that tracks what every LLM call costs.', 'Python'],
-];
-const BREAK = [
-  ['praetor', 'Automated pentest orchestrator with a hard scope gate and a full audit trail.', 'Python'],
-  ['prompt-injection-lab', 'Offline lab: exploit an AI agent, then defend it. No API key needed.', 'Python'],
-  ['mcp-sentinel', 'Security linter for MCP configs: tool poisoning, secrets, supply-chain risk.', 'Python'],
-  ['injectsweep', 'Catches prompt-injection payloads hidden in documents before RAG ingests them.', 'Python'],
-  ['tracewarden', 'Scans recorded agent tool calls for injection, exfiltration and RCE patterns.', 'Python'],
-  ['leakprobe', 'Tests how easily a model leaks its system prompt, across 42 attacks.', 'Python'],
-  ['cve-advisor', 'LLM-assisted CVE triage over NVD and Exploit-DB.', 'Python'],
-  ['breachintel', 'OSINT breach intelligence aggregator — forums, ransomware feeds, geo enrichment.', 'Python'],
-  ['envsentry', 'Context-aware secret scanner with a pre-commit guard.', 'Python'],
-];
-function list(id, items) {
-  document.getElementById(id).innerHTML = items.map(([n, d, l]) =>
-    `<a class="proj" href="${GH}${n}"><div class="pn">${n}</div><div class="pd">${d}</div><div class="pm" data-r="${n}">${l}</div></a>`).join('');
-}
-list('build-list', BUILD); list('break-list', BREAK);
+(() => {
+  const out = document.getElementById('out');
+  const form = document.getElementById('form');
+  const input = document.getElementById('cmd');
+  const chips = document.getElementById('chips');
+  const github = 'https://github.com/Danush-Aries';
+  const commands = new Map([
+    ['help', ['whoami · projects · skills · education · contact · hire · github · clear']],
+    ['whoami', ['Dhanush Shankar · AI & security engineer · B.Tech CSE 2026 · Bengaluru']],
+    ['projects', ['Selected work: ', ['#work', 'browse project cards']]],
+    ['skills', ['Python · TypeScript · FastAPI · React · SQL · Docker · RAG · MCP']],
+    ['education', ['B.Tech CSE, GITAM University (2022–2026)']],
+    ['contact', [['mailto:danushankar3@gmail.com', 'Email Dhanush'], ' · ', ['https://linkedin.com/in/dhanush-shankar-u', 'LinkedIn']]],
+    ['hire', ['Open to internships and entry-level roles. ', ['#contact', 'Get in touch']]],
+    ['github', [[github, 'GitHub profile']]],
+    ['sudo', ['This terminal is read-only.']]
+  ]);
+  const run = raw => {
+    const query = raw.trim().toLowerCase().slice(0, 120);
+    if (!query) return;
+    const command = query.split(/\s+/)[0];
+    if (command === 'clear') { out.replaceChildren(); return; }
+    const line = document.createElement('div');
+    line.className = 'cmd';
+    line.textContent = '$ ' + query;
+    const reply = document.createElement('div');
+    const parts = commands.get(command);
+    if (!parts) reply.className = 'err';
+    for (const part of parts || ['Command not found. Try help.']) {
+      if (!Array.isArray(part)) { reply.append(part); continue; }
+      const a = document.createElement('a');
+      a.href = part[0]; a.textContent = part[1];
+      reply.append(a);
+    }
+    out.append(line, reply);
+    while (out.childElementCount > 80) out.firstElementChild.remove();
+    out.scrollTop = out.scrollHeight;
+  };
+  form.hidden = false; chips.hidden = false;
+  form.addEventListener('submit', event => { event.preventDefault(); run(input.value); input.value = ''; });
+  chips.querySelectorAll('button').forEach(button => button.addEventListener('click', () => run(button.dataset.c)));
 
-// live numbers from the GitHub API (falls back to static text if rate-limited)
-fetch('https://api.github.com/users/Danush-Aries').then(r => r.ok && r.json()).then(u => {
-  if (u && u.public_repos) document.getElementById('s-repos').textContent = u.public_repos;
-}).catch(() => {});
-fetch('https://api.github.com/users/Danush-Aries/repos?per_page=100').then(r => r.ok && r.json()).then(rs => {
-  if (!Array.isArray(rs)) return;
-  rs.forEach(r => document.querySelectorAll(`[data-r="${r.name}"]`).forEach(el => {
-    const bits = [r.language || el.textContent];
-    if (r.stargazers_count) bits.push(`★ ${r.stargazers_count}`);
-    bits.push('updated ' + new Date(r.pushed_at).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }));
-    el.textContent = bits.join('   ');
-  }));
-}).catch(() => {});
-
-// terminal
-const out = document.getElementById('out'), input = document.getElementById('cmd');
-const link = (u, t) => `<a href="${u}">${t || u}</a>`;
-const CMDS = {
-  help: () => 'commands: whoami, projects, skills, education, contact, hire, github, clear',
-  whoami: () => 'Dhanush Shankar\nAI & security engineer · B.Tech CSE 2026 · Bengaluru\nI build AI agents, then try to break them.',
-  projects: () => 'build:  ' + BUILD.slice(0, 4).map(p => link(GH + p[0], p[0])).join('  ') +
-                  '\nbreak:  ' + BREAK.slice(0, 4).map(p => link(GH + p[0], p[0])).join('  ') + '\n(scroll down for all of them)',
-  skills: () => 'python  typescript  fastapi  react  sql  docker\nclaude-api  mcp  rag  ollama\nburp  nmap  metasploit  sast',
-  education: () => 'B.Tech CSE, GITAM University (2022–2026)\nEC-Council EHE · Cisco Networking & Ethical Hacking',
-  contact: () => link('mailto:danushankar3@gmail.com', 'danushankar3@gmail.com') + '\n' + link('https://linkedin.com/in/dhanush-shankar-u', 'linkedin.com/in/dhanush-shankar-u'),
-  hire: () => '<span class="ok">[+] candidate available: internships & entry-level roles</span>\nemail ' + link('mailto:danushankar3@gmail.com?subject=Opportunity%20for%20Dhanush', 'danushankar3@gmail.com') + ' and I will reply fast.',
-  github: () => { window.open(GH, '_blank', 'noopener'); return 'opening github.com/Danush-Aries'; },
-  sudo: () => '<span class="err">nice try. this terminal is read-only.</span>',
-  clear: () => { out.innerHTML = ''; return null; },
-};
-function run(raw) {
-  const c = raw.trim().toLowerCase(); if (!c) return;
-  out.insertAdjacentHTML('beforeend', `<div class="cmd">$ ${c.replace(/</g, '&lt;')}</div>`);
-  const fn = CMDS[c.split(' ')[0]];
-  const res = fn ? fn() : `<span class="err">command not found: ${c.replace(/</g, '&lt;')}</span>. try help`;
-  if (res !== null) out.insertAdjacentHTML('beforeend', `<div>${res}</div><br>`);
-  out.scrollTop = out.scrollHeight;
-}
-document.getElementById('form').addEventListener('submit', e => { e.preventDefault(); run(input.value); input.value = ''; });
-document.querySelectorAll('.chips button').forEach(b => b.addEventListener('click', () => run(b.dataset.c)));
-
-// boot sequence: the one orchestrated moment on load
-const boot = ['whoami', 'help'];
-let i = 0;
-(function next() { if (i < boot.length) { run(boot[i++]); setTimeout(next, 700); } })();
-
-// matrix rain, kept faint so it never fights the text
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const c = document.getElementById('rain'), x = c.getContext('2d');
-  const chars = 'アイウエオカキクケコサシスセソ01<>/{}[]$#';
-  let drops = [], size = 16;
-  const resize = () => { c.width = innerWidth; c.height = innerHeight; drops = Array(Math.floor(c.width / size)).fill(1); };
-  addEventListener('resize', resize); resize();
-  setInterval(() => {
-    x.fillStyle = 'rgba(2,10,6,.1)'; x.fillRect(0, 0, c.width, c.height);
-    x.font = size + 'px monospace';
-    drops.forEach((y, k) => {
-      x.fillStyle = Math.random() > .97 ? '#5ee7ff' : '#39ff88';
-      x.fillText(chars[Math.floor(Math.random() * chars.length)], k * size, y * size);
-      drops[k] = (y * size > c.height && Math.random() > .975) ? 0 : y + 1;
-    });
-  }, 55);
-}
+  const motion = document.getElementById('motion');
+  const canvas = document.getElementById('rain');
+  const ctx = canvas.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  let timer = null, drops = [];
+  function resize() {
+    canvas.width = innerWidth; canvas.height = innerHeight;
+    drops = new Array(Math.ceil(innerWidth / 20)).fill(0);
+  }
+  function stop() {
+    clearInterval(timer); timer = null; canvas.hidden = true;
+    motion.textContent = 'Enable background animation';
+    motion.setAttribute('aria-pressed', 'false');
+  }
+  motion.setAttribute('aria-pressed', 'false');
+  if (ctx && !reduce.matches) motion.hidden = false;
+  reduce.addEventListener('change', () => { stop(); motion.hidden = !ctx || reduce.matches; });
+  addEventListener('resize', () => { if (timer !== null) resize(); });
+  motion.addEventListener('click', () => {
+    if (timer !== null) { stop(); return; }
+    if (!ctx || reduce.matches) return;
+    resize(); canvas.hidden = false;
+    motion.textContent = 'Disable background animation';
+    motion.setAttribute('aria-pressed', 'true');
+    timer = setInterval(() => {
+      ctx.fillStyle = 'rgba(2,10,6,.12)'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.font = '16px monospace'; ctx.fillStyle = '#39ff88';
+      drops.forEach((y, i) => {
+        ctx.fillText('01<>/{}'[Math.floor(Math.random() * 7)], i * 20, y * 16);
+        drops[i] = y * 16 > canvas.height && Math.random() > .96 ? 0 : y + 1;
+      });
+    }, 70);
+  });
+})();
 </script>
 </body>
 </html>
