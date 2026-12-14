@@ -1,0 +1,33 @@
+name: Portfolio validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate inline JavaScript and navigation
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const vm = require('node:vm');
+          const assert = require('node:assert/strict');
+          const html = fs.readFileSync('index.html', 'utf8');
+          const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+          assert.ok(scripts.length > 0, 'No inline script found');
+          for (const script of scripts) new vm.Script(script[1]);
+          const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+          assert.equal(new Set(ids).size, ids.length, 'Duplicate IDs');
+          for (const match of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(match[1]), 'Missing anchor: ' + match[1]);
+          assert.ok(html.includes('name="viewport"'));
+          assert.ok(html.includes('project-grid'));
+          console.log('Portfolio JavaScript and anchor checks passed');
+          NODE
