@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dhanush Shankar · AI & Security Engineer</title>
-<meta name="description" content="I build AI agents, then try to break them. B.Tech CSE 2026 graduate, open to AI/ML, cybersecurity and software roles.">
+<meta name="description" content="AI agents, software engineering and defensive security. B.Tech CSE 2026 graduate, open to AI/ML, cybersecurity and software roles.">
 <meta property="og:title" content="Dhanush Shankar · AI & Security Engineer">
 <meta property="og:description" content="I build AI agents, then try to break them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,10 +155,10 @@
   @media(max-width:900px){.hero{grid-template-columns:1fr}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}nav ul{display:flex}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:560px){.project-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.skills>div{padding:13px}.contact{margin-top:65px}.mail{word-break:normal;overflow-wrap:anywhere}nav{font-size:11px}.hero{padding-top:42px}}
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+ .term{box-shadow:0 12px 35px #0003}.project-card{background:#111723}.project-card:hover{transform:translateY(-2px)}.availability span{box-shadow:none}.btn:hover{box-shadow:none}.mail:hover{text-shadow:none}.contact{background:#111e25}.project-icon{background:#172536} [data-category="security"] .project-icon{background:#17312a} </style>
 </head>
 <body>
-<canvas id="rain" aria-hidden="true"></canvas>
+
 <div class="wrap">
   <a class="skip" href="#main">Skip to content</a><nav aria-label="Main navigation">
     <span class="handle">~/danush-aries</span>
@@ -207,7 +207,7 @@
   <section id="work">
     <p class="eyebrow">01 / SELECTED WORK</p><h2>Ideas into systems.</h2>
     <p class="lead">Explore AI agents, developer tooling and defensive security projects. Archived experiments are separated from active work so you can find the most relevant code quickly.</p>
-    <div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">Featured &amp; active</button><button type="button" data-filter="build" aria-pressed="false">AI &amp; software</button><button type="button" data-filter="security" aria-pressed="false">Security</button><button type="button" data-filter="archive" aria-pressed="false">Archived</button></div><div class="project-grid"><article class="project-card" data-category="build" data-archived="false"><div class="project-top"><span>01 / ENGINEERING</span><span class="project-state">Active</span></div><div class="project-icon" aria-hidden="true">&lt;/&gt;</div><h3><a href="https://github.com/Danush-Aries/jarvis">jarvis <span aria-hidden="true">↗</span></a></h3><p>Multi-provider AI assistant with voice, web and command-line versions.</p><div class="project-bottom"><span>Python</span><a href="https://github.com/Danush-Aries/jarvis" aria-label="View jarvis source">Source ↗</a></div></article>
+    <div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">Active projects</button><button type="button" data-filter="build" aria-pressed="false">AI &amp; software</button><button type="button" data-filter="security" aria-pressed="false">Security</button><button type="button" data-filter="archive" aria-pressed="false">Archived</button></div><div class="project-grid"><article class="project-card" data-category="build" data-archived="false"><div class="project-top"><span>01 / ENGINEERING</span><span class="project-state">Active</span></div><div class="project-icon" aria-hidden="true">&lt;/&gt;</div><h3><a href="https://github.com/Danush-Aries/jarvis">jarvis <span aria-hidden="true">↗</span></a></h3><p>Multi-provider AI assistant with voice, web and command-line versions.</p><div class="project-bottom"><span>Python</span><a href="https://github.com/Danush-Aries/jarvis" aria-label="View jarvis source">Source ↗</a></div></article>
 <article class="project-card" data-category="build" data-archived="false"><div class="project-top"><span>02 / ENGINEERING</span><span class="project-state">Active</span></div><div class="project-icon" aria-hidden="true">&lt;/&gt;</div><h3><a href="https://github.com/Danush-Aries/customer-support-agent">customer-support-agent <span aria-hidden="true">↗</span></a></h3><p>Support chat that answers from a knowledge base with RAG and streams replies.</p><div class="project-bottom"><span>TypeScript</span><a href="https://github.com/Danush-Aries/customer-support-agent" aria-label="View customer-support-agent source">Source ↗</a></div></article>
 <article class="project-card" data-category="build" data-archived="false"><div class="project-top"><span>03 / ENGINEERING</span><span class="project-state">Active</span></div><div class="project-icon" aria-hidden="true">&lt;/&gt;</div><h3><a href="https://github.com/Danush-Aries/promptdiff">promptdiff <span aria-hidden="true">↗</span></a></h3><p>pytest for prompts: catches when a model or prompt change breaks outputs.</p><div class="project-bottom"><span>Python</span><a href="https://github.com/Danush-Aries/promptdiff" aria-label="View promptdiff source">Source ↗</a></div></article>
 <article class="project-card" data-category="security" data-archived="false"><div class="project-top"><span>04 / SECURITY</span><span class="project-state">Active</span></div><div class="project-icon" aria-hidden="true">&#x25C8;</div><h3><a href="https://github.com/Danush-Aries/cve-advisor">cve-advisor <span aria-hidden="true">↗</span></a></h3><p>LLM-assisted CVE triage over NVD and Exploit-DB.</p><div class="project-bottom"><span>Python</span><a href="https://github.com/Danush-Aries/cve-advisor" aria-label="View cve-advisor source">Source ↗</a></div></article>
@@ -297,15 +297,7 @@ filterProjects('all');
 fetch('https://api.github.com/users/Danush-Aries').then(r => r.ok && r.json()).then(u => {
   if (u && typeof u.public_repos === 'number') document.getElementById('s-repos').textContent = u.public_repos;
 }).catch(() => {});
-fetch('https://api.github.com/users/Danush-Aries/repos?per_page=100').then(r => r.ok && r.json()).then(rs => {
-  if (!Array.isArray(rs)) return;
-  rs.forEach(r => [...document.querySelectorAll('[data-r]')].filter(el => el.dataset.r === r.name).forEach(el => {
-    const bits = [r.language || el.textContent];
-    if (r.stargazers_count) bits.push(`★ ${r.stargazers_count}`);
-    bits.push('updated ' + new Date(r.pushed_at).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }));
-    el.textContent = bits.join('   ');
-  }));
-}).catch(() => {});
+
 
 // terminal
 const out = document.getElementById('out'), input = document.getElementById('cmd');
@@ -340,23 +332,6 @@ const boot = ['whoami', 'help'];
 let i = 0;
 (function next() { if (i < boot.length) { run(boot[i++]); setTimeout(next, 700); } })();
 
-// matrix rain, kept faint so it never fights the text
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const c = document.getElementById('rain'), x = c.getContext('2d');
-  const chars = 'アイウエオカキクケコサシスセソ01<>/{}[]$#';
-  let drops = [], size = 16;
-  const resize = () => { c.width = innerWidth; c.height = innerHeight; drops = Array(Math.floor(c.width / size)).fill(1); };
-  addEventListener('resize', resize); resize();
-  setInterval(() => {
-    x.fillStyle = 'rgba(2,10,6,.1)'; x.fillRect(0, 0, c.width, c.height);
-    x.font = size + 'px monospace';
-    drops.forEach((y, k) => {
-      x.fillStyle = Math.random() > .97 ? '#5ee7ff' : '#39ff88';
-      x.fillText(chars[Math.floor(Math.random() * chars.length)], k * size, y * size);
-      drops[k] = (y * size > c.height && Math.random() > .975) ? 0 : y + 1;
-    });
-  }, 55);
-}
 </script>
 </body>
 </html>
