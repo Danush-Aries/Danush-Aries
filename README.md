@@ -1,77 +1,87 @@
-<a href="https://danush-aries.github.io/Danush-Aries/"><img width="100%" src="https://raw.githubusercontent.com/Danush-Aries/Danush-Aries/main/banner.svg" alt="Dhanush Shankar — AI & Security Engineer" /></a>
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI+agents%2C+then+try+to+break+them.;LLM+agents+%C2%B7+MCP+%C2%B7+AI+red-teaming;B.Tech+CSE+2026+%C2%B7+open+to+AI%2FML%2C+Cyber+%26+SDE+roles&font=JetBrains+Mono&size=18&pause=1400&color=39FF88&center=true&vCenter=true&width=640&height=36" alt="I build AI agents, then try to break them." />
-<br />
-<a href="https://danush-aries.github.io/Danush-Aries/"><img src="https://img.shields.io/badge/Portfolio-Open_the_terminal-39ff88?style=for-the-badge&logo=gnometerminal&logoColor=020a06&labelColor=061510" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/dhanush-shankar-u"><img src="https://img.shields.io/badge/LinkedIn-Connect-5ee7ff?style=for-the-badge&logo=linkedin&logoColor=020a06&labelColor=061510" alt="LinkedIn" /></a>
-<a href="mailto:danushankar3@gmail.com"><img src="https://img.shields.io/badge/Email-danushankar3@gmail.com-39ff88?style=for-the-badge&logo=gmail&logoColor=020a06&labelColor=061510" alt="Email" /></a>
-</div>
+<a href="https://danush-aries.github.io/Danush-Aries/"><img width="100%" src="./banner.svg" alt="Dhanush Shankar — AI & Security Engineer"></a>
 
-```python
-class Dhanush:
-    role = "AI & Security Engineer"
-    education = "B.Tech CSE, GITAM University (2026)"
-    based_in = "Bengaluru, India"
-    builds = ["LLM agents", "MCP tools", "RAG apps", "Full-stack apps"]
-    breaks = ["prompt injection", "agent tool hijacking", "leaky system prompts", "supply-chain risk"]
-    certified = ["EC-Council EHE", "Cisco Networking & Ethical Hacking"]
-    looking_for = "Internships and entry-level roles in AI/ML, cybersecurity or SDE"
-```
+<h1 align="center">Dhanush Shankar</h1>
+<p align="center"><strong>AI Engineering · Agentic Systems · Application Security</strong></p>
+<p align="center">Building practical AI systems, evaluating their reliability, and engineering safeguards for the tools they use.</p>
+<p align="center">
+<a href="https://danush-aries.github.io/Danush-Aries/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore_work-168B69?style=for-the-badge"></a>
+<a href="https://linkedin.com/in/dhanush-shankar-u"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
+<a href="mailto:danushankar3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
 ---
 
-## 🛠️ Build — agents that act in the real world
+## Engineering focus
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[jarvis](https://github.com/Danush-Aries/jarvis)** | Multi-provider AI assistant with voice, web and CLI versions; runs on local models too | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-| **[agent-os](https://github.com/Danush-Aries/agent-os)** | Runtime for cooperating agents: scheduler, layered memory, tools, guardrails | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-| **[computer-use-agent](https://github.com/Danush-Aries/computer-use-agent)** | Claude controlling a sandboxed Linux desktop: screenshot → plan → act | ![Docker](https://img.shields.io/badge/-Docker-061510?style=flat-square&logo=docker) |
-| **[customer-support-agent](https://github.com/Danush-Aries/customer-support-agent)** | Support chat that answers from a knowledge base with RAG and streams replies | ![TypeScript](https://img.shields.io/badge/-TypeScript-061510?style=flat-square&logo=typescript) |
-| **[promptdiff](https://github.com/Danush-Aries/promptdiff)** | pytest for prompts: catches when a prompt or model change silently breaks outputs | [![CI](https://img.shields.io/github/actions/workflow/status/Danush-Aries/promptdiff/ci.yml?branch=main&label=CI&style=flat-square&color=39ff88&labelColor=061510)](https://github.com/Danush-Aries/promptdiff/actions) |
-| **[route-arena](https://github.com/Danush-Aries/route-arena)** | Typed LLM router that scores models and picks the right one per request | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-| **[fullstack-ai](https://github.com/Danush-Aries/fullstack-ai)** | Full-stack AI application with modern frontend and backend integration | ![TypeScript](https://img.shields.io/badge/-TypeScript-061510?style=flat-square&logo=typescript) |
+2026 B.Tech Computer Science and Engineering graduate from GITAM University, Bengaluru. Interested in AI systems, backend engineering, and security.
+
+| AI & agents | Security & reliability | Software engineering |
+| :--- | :--- | :--- |
+| LLM routing, RAG, tool use, orchestration | Prompt injection defense, MCP auditing, regression testing | Python, TypeScript, APIs, Docker, CI |
+
+## Selected projects
+
+### AI systems & developer tools
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**Jarvis**](https://github.com/Danush-Aries/jarvis) | Multi-provider AI assistant with CLI, web, voice and local-model fallback. |
+| [**Customer Support Agent**](https://github.com/Danush-Aries/customer-support-agent) | Streaming support chat with knowledge-base retrieval and escalation signals. |
+| [**Financial Data Analyst**](https://github.com/Danush-Aries/financial-data-analyst) | Conversational CSV/PDF analysis and chart generation. |
+| [**Route Arena**](https://github.com/Danush-Aries/route-arena) | Explainable LLM routing across cost, quality and latency. |
+| [**Computer Use Agent**](https://github.com/Danush-Aries/computer-use-agent) | Desktop agent research with Docker/VNC sandbox and action traces. |
+| [**Promptdiff**](https://github.com/Danush-Aries/promptdiff) | Prompt and model regression testing with deterministic fixtures. |
+| [**LLM Fragility Lab**](https://github.com/Danush-Aries/llm-fragility-lab) | Lightweight lexical drift scoring for model responses. |
+| [**TokenWatch**](https://github.com/Danush-Aries/tokenwatch) | Self-hosted LLM usage and cost dashboard. |
+
+### Security & defensive research
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**PRAETOR**](https://github.com/Danush-Aries/praetor) | Scope-governed security testing research, audit trails and offline simulation. |
+| [**Network Intrusion Analyzer**](https://github.com/Danush-Aries/network-intrusion-analyzer) | Suricata alert correlation, incident triage and reporting. |
+| [**MCP Sentinel**](https://github.com/Danush-Aries/mcp-sentinel) | Security linting for MCP configuration. |
+| [**Prompt Injection Lab**](https://github.com/Danush-Aries/prompt-injection-lab) | Offline learning environment for prompt injection and defenses. |
+| [**InjectSweep**](https://github.com/Danush-Aries/injectsweep) | Suspicious document content detection before RAG ingestion. |
+| [**TraceWarden**](https://github.com/Danush-Aries/tracewarden) | Security analysis of recorded agent tool calls. |
+| [**CVE Advisor**](https://github.com/Danush-Aries/cve-advisor) | Vulnerability triage research. |
+| [**BreachIntel**](https://github.com/Danush-Aries/breachintel) | Threat intelligence aggregation research. |
+
+### Additional work
+
+[Agent OS](https://github.com/Danush-Aries/agent-os) · [FullStack AI](https://github.com/Danush-Aries/FullStack_AI) · [3D Portfolio](https://github.com/Danush-Aries/portfolio-3d) · [Editorial Portfolio](https://github.com/Danush-Aries/portfolio-editorial)
+
+Some earlier projects are archived; see each repository for current maintenance status, setup and limitations. Security research is intended for authorized testing and controlled environments.
+
+## Technical toolkit
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+| Area | Tools and concepts |
+| :--- | :--- |
+| AI/ML | Claude API, Agent SDK, MCP, RAG, Ollama, LangChain, PyTorch |
+| Application security | OWASP LLM Top 10, SAST/SARIF, MITRE ATT&CK, Sigma, Burp Suite, Nmap |
+| Backend & infrastructure | FastAPI, Node.js, PostgreSQL, Linux, Docker, Git, GitHub Actions |
+
+## Education & opportunities
+
+- **B.Tech, Computer Science and Engineering** — GITAM University, 2026
+- **Certifications / training:** EC-Council EHE; Cisco Networking & Ethical Hacking
+- **Open to:** entry-level AI/ML, software engineering, and cybersecurity roles, including internships.
+
+## GitHub activity
+
+![Contribution activity](https://raw.githubusercontent.com/Danush-Aries/Danush-Aries/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
-## 🛡️ Break & defend — security for AI and code
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[praetor](https://github.com/Danush-Aries/praetor)** | Automated pentest orchestrator: recon → scan → report behind a hard scope gate, with a full audit trail | [![CI](https://img.shields.io/github/actions/workflow/status/Danush-Aries/praetor/ci.yml?branch=main&label=CI&style=flat-square&color=39ff88&labelColor=061510)](https://github.com/Danush-Aries/praetor/actions) |
-| **[prompt-injection-lab](https://github.com/Danush-Aries/prompt-injection-lab)** | Hands-on offline lab: exploit an AI agent, then defend it. No API key needed | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-| **[mcp-sentinel](https://github.com/Danush-Aries/mcp-sentinel)** | Security linter for MCP configs: tool poisoning, exposed secrets, supply-chain risk | ![CI](https://img.shields.io/badge/-CI-061510?style=flat-square&logo=githubactions) |
-| **[injectsweep](https://github.com/Danush-Aries/injectsweep)** | Finds prompt-injection payloads hidden in documents before they reach a RAG index | ![SARIF](https://img.shields.io/badge/-SARIF-061510?style=flat-square) |
-| **[tracewarden](https://github.com/Danush-Aries/tracewarden)** | Scans recorded agent tool calls for injection, data exfiltration and RCE patterns | ![OWASP](https://img.shields.io/badge/-OWASP-061510?style=flat-square) |
-| **[cve-advisor](https://github.com/Danush-Aries/cve-advisor)** | LLM-assisted CVE triage over NVD and Exploit-DB | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-| **[breachintel](https://github.com/Danush-Aries/breachintel)** | OSINT breach intelligence aggregator — forums, ransomware feeds, geo enrichment | ![Python](https://img.shields.io/badge/-Python-061510?style=flat-square&logo=python) |
-
----
-
-## ⚙️ Tech stack
-
-**Languages:** Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, Bash, Git
-
-**AI/ML:** Claude API · Agent SDK · MCP · RAG · Ollama · LangChain · PyTorch · PyMuPDF
-
-**Security:** Burp Suite · Nmap · Metasploit · SAST/SARIF · OWASP LLM Top 10 · MITRE ATT&CK · Sigma
-
-**DevOps:** Docker · Linux · GitHub Actions · PostgreSQL
-
----
-
-## 📊 GitHub activity
-
-![Contribution snake](https://github.com/Danush-Aries/Danush-Aries/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 📫 Let's connect
-
-Hiring for AI or security? I reply fast:
-
-**danushankar3@gmail.com** · [Portfolio terminal](https://danush-aries.github.io/Danush-Aries/)
-
----
-
-*Last updated: November 2026*
+<p align="center"><a href="https://danush-aries.github.io/Danush-Aries/">Portfolio</a> · <a href="https://github.com/Danush-Aries?tab=repositories">All repositories</a> · <a href="https://linkedin.com/in/dhanush-shankar-u">LinkedIn</a> · <a href="mailto:danushankar3@gmail.com">Email</a></p>
