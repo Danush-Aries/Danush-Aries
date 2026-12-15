@@ -56,6 +56,23 @@ Browse the full index: **[project-index](https://github.com/Danush-Aries/project
 
 ---
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Danush-Aries&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danush-Aries&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Danush-Aries&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Danush-Aries/Danush-Aries/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</p>
+
+---
+
 ## 🛠️ Stack
 Python · TypeScript · React · Next.js · FastAPI · Docker · GitHub Actions · PostgreSQL · SQLite · Ollama · LangGraph · MCP · Go · Rust · Tailwind · Three.js
 
