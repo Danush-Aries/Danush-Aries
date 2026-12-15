@@ -25,7 +25,7 @@ AI systems, backend engineering, security. Production-grade agentic systems, LLM
 
 ---
 
-## 🏆 Pinned (6) — Live & Tested
+## 🏆 Pinned (5) — Live & Tested
 
 <table>
 <tr>
@@ -34,41 +34,12 @@ AI systems, backend engineering, security. Production-grade agentic systems, LLM
 <td><a href="https://github.com/Danush-Aries/route-arena"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Danush-Aries&repo=route-arena&theme=tokyonight" /></a></td>
 <td><a href="https://github.com/Danush-Aries/portfolio-3d"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Danush-Aries&repo=portfolio-3d&theme=tokyonight" /></a></td>
 <td><a href="https://github.com/Danush-Aries/prompt-injection-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Danush-Aries&repo=prompt-injection-lab&theme=tokyonight" /></a></td>
-<td><a href="https://github.com/Danush-Aries/sast-scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Danush-Aries&repo=sast-scanner&theme=tokyonight" /></a></td>
 </tr>
 </table>
 
 ---
 
-## 🚀 Key Projects (All Audited: 78/87 Fully Functional)
-
-### AI Systems & Tools
-| Repo | Description | Tests |
-|:---|:---|:---:|
-| [Jarvis](https://github.com/Danush-Aries/jarvis) | Multi-provider AI assistant (voice, CLI, web, daemon). Zero keys via Claude Max/Ollama. | 20/20 ✅ |
-| [Route Arena](https://github.com/Danush-Aries/route-arena) | Explainable LLM router — Pareto cost/quality/latency. Offline eval + live arena. | 40/40 ✅ |
-| [Promptdiff](https://github.com/Danush-Aries/promptdiff) | Prompt/model regression testing — VCR cassettes, offline-by-default. | 49/49 ✅ |
-| [TokenWatch](https://github.com/Danush-Aries/tokenwatch) | LLM cost dashboard — transparent proxy, SQLite accounting, live UI. | 6/6 ✅ |
-| [Agent OS](https://github.com/Danush-Aries/agent-os) | OS for cooperating agents — scheduler, memory, tools, HITL, guardrails. | 94/94 ✅ |
-| [MCP Cloak](https://github.com/Danush-Aries/mcp-cloak) | Reversible secret/PII redaction proxy for MCP traffic. Zero deps. | 32/32 ✅ |
-
-### Security & Defense
-| Repo | Description | Tests |
-|:---|:---|:---:|
-| [PRAETOR](https://github.com/Danush-Aries/praetor) | Governed pentest orchestrator — LLM-driven recon→scan→exploit→report, scope gate. | 49/50 ✅ |
-| [Prompt Injection Lab](https://github.com/Danush-Aries/prompt-injection-lab) | Offline lab — injection, jailbreaks, RAG poisoning, tool hijacking, MCP poisoning. | 22/22 ✅ |
-| [InjectSweep](https://github.com/Danush-Aries/injectsweep) | Pre-ingestion linter for RAG — catches hidden prompt injection (OWASP LLM01). SARIF. | 58/58 ✅ |
-| [SAST Scanner](https://github.com/Danush-Aries/sast-scanner) | Python SAST — Semgrep + AST + entropy secret scanning, Claude-enriched findings. | 13/15 ✅ |
-| [ReconWeave](https://github.com/Danush-Aries/reconweave) | OSINT correlation — 20 collectors → entity graph, exposure scoring, STIX/MISP/GraphML. | 96/96 ✅ |
-| [EnvSentry](https://github.com/Danush-Aries/envsentry) | Low-FP secret scanner with pre-commit guard — context-aware, stdlib core. | 41/41 ✅ |
-| [MCP Sentinel](https://github.com/Danush-Aries/mcp-sentinel) | MCP trust boundary linter — tool poisoning, dangerous caps, supply-chain risk. SARIF. | 32/32 ✅ |
-
-### Portfolios (7 Variants, All Build)
-[Portfolio 3D](https://github.com/Danush-Aries/portfolio-3d) · [Portfolio Editorial](https://github.com/Danush-Aries/portfolio-editorial) · [Editorial B](https://github.com/Danush-Aries/portfolio-editorial-b) · [Editorial A](https://github.com/Danush-Aries/portfolio-editorial-a) · [Editorial C](https://github.com/Danush-Aries/portfolio-editorial-c) · [Danush-Aries Portfolio](https://github.com/Danush-Aries/danush-aries-portfolio) · [Profile Showcase](https://github.com/Danush-Aries/profile-showcase) · [Studio](https://github.com/Danush-Aries/studio)
-
----
-
-## 🌐 Live Demos (No Install)
+## 🌐 Live Demos
 
 | Demo | Link |
 |:---|:---|
@@ -80,35 +51,8 @@ AI systems, backend engineering, security. Production-grade agentic systems, LLM
 
 ---
 
-## 🐳 Docker (Run Locally)
-
-```bash
-# Jarvis AI assistant
-docker run -it --rm danusharies/jarvis:latest
-
-# Route Arena LLM router
-docker run -p 8000:8000 danusharies/route-arena:latest
-
-# TokenWatch cost dashboard
-docker run -p 8080:8080 -v tokenwatch-data:/data danusharies/tokenwatch:latest
-
-# Prompt Injection Lab
-docker run -p 8000:8000 danusharies/prompt-injection-lab:latest
-
-# SAST Scanner
-docker run -v $(pwd):/src danusharies/sast-scanner:latest scan /src
-```
-
----
-
-## 📊 Health (2026-12-15 Audit)
-
-| Status | Count |
-|:---|:---:|
-| ✅ Fully Functional | 78 |
-| ⚠️ Partial (upstream API drift) | 5 |
-| 🔴 Blocked (dep incompat) | 4 |
-| 📦 Archived/Empty | 4 |
+## 📦 All Projects
+Browse the full index: **[project-index](https://github.com/Danush-Aries/project-index)** — searchable, categorized, with live links.
 
 ---
 
@@ -132,6 +76,7 @@ AI/ML Engineering · Software Engineering · Cybersecurity · Research
 <p align="center">
   <a href="https://danush-aries.github.io/Danush-Aries/"><strong>Portfolio</strong></a> · 
   <a href="https://github.com/Danush-Aries?tab=repositories"><strong>All 87 Repos</strong></a> · 
+  <a href="https://github.com/Danush-Aries/project-index"><strong>Project Index</strong></a> · 
   <a href="https://linkedin.com/in/dhanush-shankar-u"><strong>LinkedIn</strong></a> · 
   <a href="mailto:danushankar3@gmail.com"><strong>Email</strong></a>
 </p>
