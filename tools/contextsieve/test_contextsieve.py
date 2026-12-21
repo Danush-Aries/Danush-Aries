@@ -21,6 +21,31 @@ class ContextSieveTests(unittest.TestCase):
         self.assertIn("ERROR:",result)
         self.assertIn("[truncated]",result)
 
+    def test_minimum_budget_truncates_long_line(self):
+        for budget in (128, 129, 130, 131):
+            result = contextsieve.compact("ERROR: connection refused " + "x" * 200, budget)
+            self.assertLessEqual(len(result), budget)
+            self.assertIn("ERROR: connection refused", result)
+            self.assertIn("[truncated]", result)
+            self.assertIn("omitted", result)
+
+    def test_minimum_budget_prioritizes_important_line(self):
+        log = "\n".join(["info step " + str(i) for i in range(40)] + ["ERROR: connection refused " + "x" * 200])
+        result = contextsieve.compact(log, 128)
+        self.assertLessEqual(len(result), 128)
+        self.assertIn("ERROR: connection refused", result)
+        self.assertIn("[truncated]", result)
+        self.assertIn("40 original lines omitted", result)
+
+    def test_cli_minimum_budget(self):
+        out = io.StringIO()
+        with patch("sys.stdin", io.StringIO("ERROR: connection refused " + "x" * 200)), contextlib.redirect_stdout(out):
+            self.assertEqual(contextsieve.main(["--max-chars", "128"]), 0)
+        output = out.getvalue().rstrip("\n")
+        self.assertLessEqual(len(output), 128)
+        self.assertIn("ERROR: connection refused", output)
+        self.assertIn("[truncated]", output)
+
     def test_unicode_and_empty(self):
         self.assertEqual(contextsieve.compact("తెలుగు\n"),"తెలుగు")
         self.assertEqual(contextsieve.compact(""),"")

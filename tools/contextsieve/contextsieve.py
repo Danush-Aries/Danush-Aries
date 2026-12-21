@@ -21,8 +21,9 @@ def compact(text, max_chars=6000):
     body = "\n".join(rendered)
     if len(body) <= max_chars:
         return body
-    # Reserve space for a notice; prefer warning/error lines, then boundaries.
-    reserve = 100
+    # Reserve only what the omission notice needs so minimum budgets (128-131) keep content.
+    max_notice = f"[ContextSieve: {len(lines)} original lines omitted; review full log for details]"
+    reserve = min(len(max_notice) + 1, max_chars - 24)
     budget = max_chars - reserve
     priority = list(dict.fromkeys([i for i, (line, _) in enumerate(groups) if IMPORTANT.search(line)] + [0, len(groups)-1] + list(range(len(groups)-1,-1,-1))))
     chosen = {}
@@ -31,12 +32,13 @@ def compact(text, max_chars=6000):
         if remaining <= 1:
             break
         line = rendered[i]
-        if len(line) + 1 <= remaining:
+        sep = 1 if chosen else 0
+        if len(line) + sep <= remaining:
             chosen[i] = line
-            remaining -= len(line) + 1
-        elif remaining >= 32 and not chosen:
-            chosen[i] = line[:remaining-14] + " [truncated]"
-            remaining -= len(chosen[i]) + 1
+            remaining -= len(line) + sep
+        elif remaining >= 24 and not chosen:
+            chosen[i] = line[:remaining-12] + " [truncated]"
+            remaining -= len(chosen[i])
     omitted = sum(count for i, (_, count) in enumerate(groups) if i not in chosen)
     notice = f"[ContextSieve: {omitted} original lines omitted; review full log for details]"
     return "\n".join([notice] + [chosen[i] for i in sorted(chosen)])[:max_chars]

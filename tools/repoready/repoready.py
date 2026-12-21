@@ -26,8 +26,9 @@ def inspect(root):
         except (OSError, UnicodeError, ValueError):
             add("npm manifest", False, "Repair invalid or unreadable package.json.")
         add("JS lockfile", present("package-lock.json", "pnpm-lock.yaml", "yarn.lock", "bun.lock", "bun.lockb"), "Commit the lockfile for reproducible installs.")
-    if present("pyproject.toml", "requirements.txt", "setup.py"):
-        add("Python dependency declaration", present("pyproject.toml", "requirements.txt", "setup.cfg"), "Declare dependencies explicitly.")
+    python_deps = ("pyproject.toml", "requirements.txt", "setup.py", "setup.cfg")
+    if present(*python_deps):
+        add("Python dependency declaration", present(*python_deps), "Declare dependencies explicitly.")
     return checks
 
 def main(argv=None):

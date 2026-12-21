@@ -8,7 +8,7 @@
   <a href="https://danush-aries.github.io/Danush-Aries/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore-168B69?style=for-the-badge&logo=firefox"></a>
   <a href="https://linkedin.com/in/dhanush-shankar-u"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
   <a href="mailto:danushankar3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail"></a>
-  <a href="https://github.com/Danush-Aries?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-87-blue?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Danush-Aries?tab=repositories"><img alt="Public Repositories" src="https://img.shields.io/badge/Public_Repos-61-blue?style=for-the-badge&logo=github"></a>
 </p>
 
 ---
@@ -47,7 +47,16 @@ AI systems, backend engineering, security. Production-grade agentic systems, LLM
 | Portfolio Editorial | <a href="https://danush-aries.github.io/portfolio-editorial/" target="_blank">Live</a> |
 | Profile Showcase | <a href="https://danush-aries.github.io/profile-showcase/" target="_blank">Live</a> |
 | Danush-Aries Portfolio | <a href="https://danush-aries.github.io/Danush-Aries/" target="_blank">Live</a> |
+| Study Desk | <a href="https://danush-aries.github.io/Danush-Aries/students/" target="_blank">Live</a> |
+| 3D Experience | <a href="https://danush-aries.github.io/Danush-Aries/immersive/" target="_blank">Live</a> |
 | Prompt Injection Lab | <a href="https://danush-aries.github.io/prompt-injection-lab/" target="_blank">Live</a> |
+
+---
+
+## 🧰 Developer Utilities
+Local-first, zero-dependency Python utilities in [`tools/`](./tools/README.md):
+- **[RepoReady](./tools/repoready/README.md)** — static repository readiness checks and CI-friendly JSON output.
+- **[ContextSieve](./tools/contextsieve/README.md)** — bounded log compaction preserving warning/error lines with explicit omission notices.
 
 ---
 
@@ -92,7 +101,7 @@ AI/ML Engineering · Software Engineering · Cybersecurity · Research
 
 <p align="center">
   <a href="https://danush-aries.github.io/Danush-Aries/"><strong>Portfolio</strong></a> · 
-  <a href="https://github.com/Danush-Aries?tab=repositories"><strong>All 87 Repos</strong></a> · 
+  <a href="https://github.com/Danush-Aries?tab=repositories"><strong>All 61 Public Repos</strong></a> ·
   <a href="https://github.com/Danush-Aries/project-index"><strong>Project Index</strong></a> · 
   <a href="https://linkedin.com/in/dhanush-shankar-u"><strong>LinkedIn</strong></a> · 
   <a href="mailto:danushankar3@gmail.com"><strong>Email</strong></a>
